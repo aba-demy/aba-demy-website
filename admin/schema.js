@@ -168,7 +168,7 @@
         { k: 'privacy_page.sections', l: 'أقسام السياسة', t: 'list', itemName: 'قسم', fields: [t('title', 'عنوان القسم'), ta('text', 'النص', { rows: 5 })] },
         h('القائمة العلوية'),
         t('nav.home', 'الرئيسية'), t('nav.about', 'عن الأكاديمية'), t('nav.programs', 'البرامج'), t('nav.why', 'لماذا نحن'), t('nav.store', 'المتجر'),
-        t('nav.services', 'الخدمات'), t('nav.library', 'المكتبة'), t('nav.contact', 'تواصل معنا'), t('nav.register', 'التسجيل'), t('nav.cta', 'الزر الداكن في القائمة'),
+        t('nav.services', 'الخدمات'), t('nav.library', 'المكتبة'), t('nav.contact', 'تواصل معنا'), t('nav.register', 'التسجيل'), t('nav.cta', 'الزر الداكن في القائمة'), t('nav.platform', 'أيقونة دخول المنصة (وصف للقارئ)'),
         h('اسم الأكاديمية والتذييل'),
         t('brand.name', 'اسم الأكاديمية'), ta('footer.tagline', 'نص التذييل'), t('footer.copyright', 'حقوق النشر')
       ]

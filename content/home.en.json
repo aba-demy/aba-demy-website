@@ -27,7 +27,8 @@
     "library": "Knowledge Library",
     "contact": "Contact",
     "register": "Register",
-    "cta": "Register Interest"
+    "cta": "Register Interest",
+    "platform": "Platform login"
   },
   "hero": {
     "title_html": "Knowledge into Practice. Behavior into Impact.",

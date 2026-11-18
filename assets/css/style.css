@@ -716,6 +716,22 @@ body.ltr .store-price { font-family: 'Plus Jakarta Sans', sans-serif; }
 }
 .cart-btn:hover { border-color: var(--navy); }
 .cart-btn svg { width: 20px; height: 20px; }
+
+/* Platform login icon (nav): same look as the cart button */
+.account-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    flex-shrink: 0;
+}
+.account-btn:hover { border-color: var(--navy); }
+.account-btn svg { width: 20px; height: 20px; }
 .cart-btn.bump { animation: cartBump .5s ease; border-color: var(--accent); }
 @keyframes cartBump {
     0% { transform: scale(1); }
@@ -1021,6 +1037,7 @@ body.ltr .library-cta::after { content: ' \2192'; }
     .logo a { font-size: 21px; }
     .nav-actions { display: contents; }
     .cart-btn { order: 2; }
+    .account-btn { order: 2; }
     .nav-toggle { display: flex; order: 3; }
     .nav-links { display: none; order: 4; width: 100%; flex-direction: column; gap: 0; padding-top: 6px; border-top: 1px solid var(--line); }
     .nav-links a { display: block; padding: 13px 4px; font-size: 16px; border-bottom: 1px solid var(--line); }
