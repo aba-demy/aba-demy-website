@@ -1,0 +1,4 @@
+# Allow the LearnWorlds platform (learn.aba-demy.com) to load the Thmanyah font files.
+# Fonts are cross-origin for the platform, so the browser needs this CORS header.
+/assets/fonts/*
+  Access-Control-Allow-Origin: https://learn.aba-demy.com
