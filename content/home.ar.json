@@ -338,6 +338,7 @@
       },
       {
         "id": "abat-online",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website",
         "name": "برنامج ABAT — أونلاين",
         "type": "أونلاين",
         "price": 100,
@@ -360,6 +361,7 @@
       },
       {
         "id": "item-hwr3r",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D9%81%D8%AD%D8%B5+%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A+ABAT&entry.1273823068=Website",
         "name": "اختبار الكفاءة - فني تحليل سلوك تطبيقي ",
         "type": "",
         "price": 80,
