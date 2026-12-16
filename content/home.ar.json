@@ -118,6 +118,7 @@
         "tag": "المستوى الأول · متاح الآن",
         "name": "فني تحليل السلوك التطبيقي",
         "code": "ABAT",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website",
         "description": "المستوى المهني الأول لتقديم التدخلات السلوكية المباشرة للأطفال. يشمل 40 ساعة تدريب نظري و15 ساعة إشراف عملي مع تطبيق المهارات وتحليل الحالات والتوجيه المباشر.",
         "features": [
           {
@@ -137,6 +138,7 @@
         "tag": "المستوى المتقدم · قريبًا",
         "name": "ممارس تحليل السلوك التطبيقي المؤهل",
         "code": "QASP",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=QASP-S&entry.1443381699=Website",
         "description": "برنامج مهني متقدم يستهدف الممارسين الراغبين في تطوير معارفهم ومهاراتهم في تحليل السلوك التطبيقي، والانتقال إلى مستوى أعلى من الكفاءة المهنية وفق الأطر المعتمدة.",
         "features": [
           {
@@ -201,8 +203,10 @@
     "title": "سجّل اهتمامك بالانضمام",
     "description": "املأ النموذج وسيتواصل معك فريقنا بتفاصيل البرنامج ومواعيد الدفعات القادمة. المقاعد محدودة (15 متدربًا لكل دفعة).",
     "whatsapp_label": "أو تواصل عبر واتساب مباشرة",
+    "interest_button": "سجّل اهتمامك الآن",
+    "interest_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.1443381699=Website",
     "form_subject": "طلب تسجيل جديد — ABA Demy",
-    "form_note": "بإرسالك هذا النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن طلبك فقط، ولا نبيعها. تمر النماذج عبر خدمة خارجية لمعالجتها (Web3Forms).",
+    "form_note": "بإرسالك النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن البرامج فقط، ولا نبيعها. يُفتح النموذج في Google Forms.",
     "form_name_label": "الاسم الكامل",
     "form_email_label": "البريد الإلكتروني",
     "form_phone_label": "الهاتف / واتساب",
@@ -303,7 +307,7 @@
     ],
     "form_message_label": "الرسالة",
     "form_submit": "أرسل الرسالة",
-    "form_note": "بإرسالك هذا النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن طلبك فقط، ولا نبيعها. تمر النماذج عبر خدمة خارجية لمعالجتها (Web3Forms).",
+    "form_note": "بإرسالك النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن البرامج فقط، ولا نبيعها. يُفتح النموذج في Google Forms.",
     "info_title": "طرق أخرى للتواصل",
     "form_subject": "استفسار جديد — نموذج التواصل"
   },

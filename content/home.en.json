@@ -118,6 +118,7 @@
         "tag": "Level One · Available now",
         "name": "Applied Behavior Analysis Technician",
         "code": "ABAT",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website",
         "description": "The entry professional level for delivering direct behavioral interventions to children. Includes 40 hours of theory and 15 hours of supervised practice with skill application, case analysis, and direct mentoring.",
         "features": [
           {
@@ -137,6 +138,7 @@
         "tag": "Advanced Level · Coming soon",
         "name": "Qualified Applied Behavior Analysis Specialist",
         "code": "QASP",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=QASP-S&entry.1443381699=Website",
         "description": "An advanced professional program for practitioners who want to deepen their knowledge and skills in Applied Behavior Analysis and move to a higher tier of professional competency under recognized frameworks.",
         "features": [
           {
@@ -201,8 +203,10 @@
     "title": "Register your interest",
     "description": "Fill in the form and our team will reach out with program details and upcoming cohort dates. Seats are limited (15 trainees per cohort).",
     "whatsapp_label": "Or contact us directly on WhatsApp",
+    "interest_button": "Register your interest",
+    "interest_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.1443381699=Website",
     "form_subject": "New Registration — ABA Demy",
-    "form_note": "By submitting this form you allow us to use your details only to get back to you about your request. We never sell them. Forms are processed by an external service (Web3Forms).",
+    "form_note": "By submitting the form you allow us to use your details only to get in touch with you about our programs. We never sell them. The form opens in Google Forms.",
     "form_name_label": "Full name",
     "form_email_label": "Email",
     "form_phone_label": "Phone / WhatsApp",
@@ -303,7 +307,7 @@
     ],
     "form_message_label": "Message",
     "form_submit": "Send Message",
-    "form_note": "By submitting this form you allow us to use your details only to get back to you about your request. We never sell them. Forms are processed by an external service (Web3Forms).",
+    "form_note": "By submitting the form you allow us to use your details only to get in touch with you about our programs. We never sell them. The form opens in Google Forms.",
     "info_title": "Other ways to reach us",
     "form_subject": "New Inquiry — Contact Form"
   },

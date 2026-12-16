@@ -46,6 +46,7 @@
         t('programs.eyebrow', 'العنوان الصغير'), t('programs.title', 'العنوان'),
         { k: 'programs.items', l: 'البرامج', t: 'list', itemName: 'برنامج', fields: [
           { k: 'active', l: 'متاح الآن للتسجيل', t: 'bool', shared: true },
+          { k: 'register_url', l: 'رابط زر البرنامج (التسجيل أو الاهتمام)', t: 'url', shared: true },
           t('tag', 'الوسم (مثال: المستوى الأول · متاح الآن)'),
           t('name', 'اسم البرنامج'),
           t('code', 'الرمز المختصر (مثال: ABAT)', { shared: true }),
@@ -64,11 +65,8 @@
         h('نموذج «سجّل اهتمامك» في الصفحة الرئيسية'),
         t('register.eyebrow', 'العنوان الصغير'), t('register.title', 'العنوان'), ta('register.description', 'الوصف'),
         t('register.whatsapp_label', 'نص رابط واتساب'),
-        t('register.form_name_label', 'عنوان حقل الاسم'), t('register.form_email_label', 'عنوان حقل البريد'), t('register.form_phone_label', 'عنوان حقل الهاتف'),
-        t('register.form_city_label', 'عنوان حقل المدينة'), t('register.form_program_label', 'عنوان حقل البرنامج'),
-        { k: 'register.form_program_options', l: 'خيارات البرنامج في القائمة', t: 'list', itemName: 'خيار', fields: [t('value', 'القيمة التي تصلك في الرسالة', { shared: false }), t('text', 'النص الظاهر')] },
-        t('register.form_background_label', 'عنوان حقل الخلفية المهنية'), t('register.form_background_placeholder', 'النص التوضيحي داخل حقل الخلفية'),
-        t('register.form_submit', 'نص زر الإرسال'), t('register.form_note', 'الملاحظة تحت النموذج'), t('register.form_subject', 'عنوان الرسالة التي تصلك بالبريد')
+        t('register.interest_button', 'نص الزر'), { k: 'register.interest_url', l: 'رابط نموذج الاهتمام', t: 'url', shared: true },
+        t('register.form_note', 'الملاحظة تحت الزر')
       ]
     },
     {

@@ -540,6 +540,7 @@ section h2 {
 }
 .register-intro h2 { font-size: 30px; }
 .register-intro p { color: var(--muted); font-size: 17px; margin-bottom: 20px; }
+.register-cta { align-self: center; }
 .whatsapp-link {
     display: inline-block;
     color: var(--accent);

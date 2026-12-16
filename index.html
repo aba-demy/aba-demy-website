@@ -292,7 +292,7 @@
                                 <li data-cms="text"></li>
                             </template>
                         </ul>
-                        <a href="#register" class="btn-primary btn-block" data-cms="cta"></a>
+                        <a href="#register" class="btn-primary btn-block" data-cms="cta" data-cms-attr="href:register_url"></a>
                     </div>
                 </template>
 
@@ -310,7 +310,7 @@
                         <li>إشراف عملي وتحليل حالات</li>
                         <li>تحضير لاختبار الاعتماد الدولي</li>
                     </ul>
-                    <a href="#register" class="btn-primary btn-block">سجّل في هذا البرنامج</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website" class="btn-primary btn-block" target="_blank" rel="noopener">سجّل في هذا البرنامج</a>
                 </div>
 
                 <div class="program-card">
@@ -327,7 +327,7 @@
                         <li>تصميم وتطوير البرامج السلوكية</li>
                         <li>برامج تعليم مستمر</li>
                     </ul>
-                    <a href="#register" class="btn-ghost btn-block">سجّل اهتمامك المبكر</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=QASP-S&entry.1443381699=Website" class="btn-ghost btn-block" target="_blank" rel="noopener">سجّل اهتمامك المبكر</a>
                 </div>
             </div>
         </div>
@@ -429,51 +429,10 @@
                     </a>
                 </div>
 
-                <form class="register-form" action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="5b5fd8d2-0c97-4e56-983d-db5016750f2a" data-cms-attr="value:forms.access_key">
-                    <input type="hidden" name="subject" value="طلب تسجيل جديد — ABA Demy" data-cms-attr="value:register.form_subject">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
-
-                    <div class="field">
-                        <label for="name" data-cms="register.form_name_label">الاسم الكامل</label>
-                        <input type="text" id="name" name="الاسم" required>
-                    </div>
-
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="email" data-cms="register.form_email_label">البريد الإلكتروني</label>
-                            <input type="email" id="email" name="البريد" required>
-                        </div>
-                        <div class="field">
-                            <label for="phone" data-cms="register.form_phone_label">الهاتف / واتساب</label>
-                            <input type="tel" id="phone" name="الهاتف" required>
-                        </div>
-                    </div>
-
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="city" data-cms="register.form_city_label">المدينة</label>
-                            <input type="text" id="city" name="المدينة" required>
-                        </div>
-                        <div class="field">
-                            <label for="program" data-cms="register.form_program_label">البرنامج المطلوب</label>
-                            <select id="program" name="البرنامج" required data-cms-list="register.form_program_options">
-                                <template><option data-cms="text" data-cms-attr="value:value"></option></template>
-                                <option value="ABAT">فني السلوك ABAT</option>
-                                <option value="QASP">ممارس مؤهل QASP (قريبًا)</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="field">
-                        <label for="background" data-cms="register.form_background_label">خلفيتك المهنية</label>
-                        <textarea id="background" name="الخلفية_المهنية" rows="3" data-cms-attr="placeholder:register.form_background_placeholder"
-                            placeholder="مثال: أخصائي تربية خاصة، معالج نطق، طالب، ولي أمر..."></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-primary btn-block" data-cms="register.form_submit">إرسال الطلب</button>
-                    <p class="form-note"><span data-cms="register.form_note">بإرسالك هذا النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن طلبك فقط، ولا نبيعها. تمر النماذج عبر خدمة خارجية لمعالجتها (Web3Forms).</span> <a href="privacy.html" data-cms="privacy_page.link_label">سياسة الخصوصية</a></p>
-                </form>
+                <div class="register-cta">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.1443381699=Website" class="btn-primary btn-block" target="_blank" rel="noopener" data-cms="register.interest_button" data-cms-attr="href:register.interest_url">سجّل اهتمامك الآن</a>
+                    <p class="form-note"><span data-cms="register.form_note">بإرسالك النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن البرامج فقط، ولا نبيعها. يُفتح النموذج في Google Forms.</span> <a href="privacy.html" data-cms="privacy_page.link_label">سياسة الخصوصية</a></p>
+                </div>
             </div>
         </div>
     </section>

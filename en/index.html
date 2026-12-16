@@ -295,7 +295,7 @@
                                 <li data-cms="text"></li>
                             </template>
                         </ul>
-                        <a href="#register" class="btn-primary btn-block" data-cms="cta"></a>
+                        <a href="#register" class="btn-primary btn-block" data-cms="cta" data-cms-attr="href:register_url"></a>
                     </div>
                 </template>
 
@@ -314,7 +314,7 @@
                         <li>Practical supervision & case analysis</li>
                         <li>International certification exam prep</li>
                     </ul>
-                    <a href="#register" class="btn-primary btn-block">Register for this program</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website" class="btn-primary btn-block" target="_blank" rel="noopener">Register for this program</a>
                 </div>
 
                 <div class="program-card">
@@ -331,7 +331,7 @@
                         <li>Designing behavior programs</li>
                         <li>Continuing education programs</li>
                     </ul>
-                    <a href="#register" class="btn-ghost btn-block">Register early interest</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=QASP-S&entry.1443381699=Website" class="btn-ghost btn-block" target="_blank" rel="noopener">Register early interest</a>
                 </div>
             </div>
         </div>
@@ -433,51 +433,10 @@
                     </a>
                 </div>
 
-                <form class="register-form" action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="5b5fd8d2-0c97-4e56-983d-db5016750f2a" data-cms-attr="value:forms.access_key">
-                    <input type="hidden" name="subject" value="New Registration — ABA Demy" data-cms-attr="value:register.form_subject">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
-
-                    <div class="field">
-                        <label for="name" data-cms="register.form_name_label">Full name</label>
-                        <input type="text" id="name" name="Name" required>
-                    </div>
-
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="email" data-cms="register.form_email_label">Email</label>
-                            <input type="email" id="email" name="Email" required>
-                        </div>
-                        <div class="field">
-                            <label for="phone" data-cms="register.form_phone_label">Phone / WhatsApp</label>
-                            <input type="tel" id="phone" name="Phone" required>
-                        </div>
-                    </div>
-
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="city" data-cms="register.form_city_label">City</label>
-                            <input type="text" id="city" name="City" required>
-                        </div>
-                        <div class="field">
-                            <label for="program" data-cms="register.form_program_label">Program</label>
-                            <select id="program" name="Program" required data-cms-list="register.form_program_options">
-                                <template><option data-cms="text" data-cms-attr="value:value"></option></template>
-                                <option value="ABAT">ABAT Technician</option>
-                                <option value="QASP">QASP Specialist (soon)</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="field">
-                        <label for="background" data-cms="register.form_background_label">Professional background</label>
-                        <textarea id="background" name="Background" rows="3" data-cms-attr="placeholder:register.form_background_placeholder"
-                            placeholder="e.g. special education specialist, speech therapist, student, parent..."></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-primary btn-block" data-cms="register.form_submit">Submit request</button>
-                    <p class="form-note"><span data-cms="register.form_note">By submitting this form you allow us to use your details only to get back to you about your request. We never sell them. Forms are processed by an external service (Web3Forms).</span> <a href="privacy.html" data-cms="privacy_page.link_label">Privacy Policy</a></p>
-                </form>
+                <div class="register-cta">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.1443381699=Website" class="btn-primary btn-block" target="_blank" rel="noopener" data-cms="register.interest_button" data-cms-attr="href:register.interest_url">Register your interest</a>
+                    <p class="form-note"><span data-cms="register.form_note">By submitting the form you allow us to use your details only to get in touch with you about our programs. We never sell them. The form opens in Google Forms.</span> <a href="privacy.html" data-cms="privacy_page.link_label">Privacy Policy</a></p>
+                </div>
             </div>
         </div>
     </section>
