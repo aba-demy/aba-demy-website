@@ -137,7 +137,7 @@
     <!-- CONTACT -->
     <section class="contact-page">
         <div class="container">
-            <div class="register-wrap">
+            <div class="register-wrap" style="grid-template-columns:1fr;max-width:560px;margin:0 auto">
                 <div class="register-intro">
                     <span class="contact-info-title" data-cms="contact_page.info_title">طرق أخرى للتواصل</span>
                     <div class="contact-info-list">
@@ -158,43 +158,6 @@
                         </a>
                     </div>
                 </div>
-
-                <form class="register-form" action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="5b5fd8d2-0c97-4e56-983d-db5016750f2a" data-cms-attr="value:forms.access_key">
-                    <input type="hidden" name="subject" value="استفسار جديد — نموذج التواصل" data-cms-attr="value:contact_page.form_subject">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
-
-                    <div class="field">
-                        <label for="c-name" data-cms="contact_page.form_name_label">الاسم</label>
-                        <input type="text" id="c-name" name="الاسم" required>
-                    </div>
-
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="c-email" data-cms="contact_page.form_email_label">البريد الإلكتروني</label>
-                            <input type="email" id="c-email" name="البريد" required>
-                        </div>
-                        <div class="field">
-                            <label for="c-type" data-cms="contact_page.form_type_label">نوع الاستفسار</label>
-                            <select id="c-type" name="نوع_الاستفسار" required data-cms-list="contact_page.form_type_options">
-                                <template><option data-cms="text" data-cms-attr="value:text"></option></template>
-                                <option value="البرامج التدريبية">البرامج التدريبية</option>
-                                <option value="خدمات الأسر">خدمات الأسر</option>
-                                <option value="خدمات الأخصائيين">خدمات الأخصائيين</option>
-                                <option value="الشراكات">الشراكات</option>
-                                <option value="أخرى">أخرى</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="field">
-                        <label for="c-message" data-cms="contact_page.form_message_label">الرسالة</label>
-                        <textarea id="c-message" name="الرسالة" rows="4" placeholder="اكتب استفسارك هنا..." required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-primary btn-block" data-cms="contact_page.form_submit">أرسل الرسالة</button>
-                    <p class="form-note"><span data-cms="contact_page.form_note">بإرسالك هذا النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن طلبك فقط، ولا نبيعها. تمر النماذج عبر خدمة خارجية لمعالجتها (Web3Forms).</span> <a href="privacy.html" data-cms="privacy_page.link_label">سياسة الخصوصية</a></p>
-                </form>
             </div>
         </div>
     </section>

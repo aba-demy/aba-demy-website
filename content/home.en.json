@@ -387,9 +387,6 @@
     "qaba_badge_1": "/assets/images/qaba-badge-1.jpeg",
     "qaba_badge_2": "/assets/images/qaba-badge-2.jpeg"
   },
-  "forms": {
-    "access_key": "5b5fd8d2-0c97-4e56-983d-db5016750f2a"
-  },
   "register_page": {
     "eyebrow": "Registration",
     "title": "Register for the program",
@@ -446,7 +443,7 @@
       },
       {
         "title": "Who your data passes through",
-        "text": "Registration and interest data is stored in Google services (Forms, Sheets and Drive) under the academy's account, and only the people who run the academy can see it. Contact forms are sent through Web3Forms (a third-party service) to our email inbox. The website is hosted on Cloudflare and its files are stored on GitHub. If you contact us on WhatsApp, the conversation is governed by WhatsApp's policy. We share your data with these providers only as far as needed to run the site, manage registration and receive your request."
+        "text": "Registration and interest data is stored in Google services (Forms, Sheets and Drive) under the academy's account, and only the people who run the academy can see it. The website is hosted on Cloudflare and its files are stored on GitHub. If you contact us on WhatsApp, the conversation is governed by WhatsApp's policy. We share your data with these providers only as far as needed to run the site, manage registration and receive your request."
       },
       {
         "title": "Cart and browser storage",

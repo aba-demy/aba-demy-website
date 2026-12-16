@@ -130,70 +130,19 @@
         <div class="container">
             <span class="section-eyebrow" data-cms="register_page.eyebrow">التسجيل</span>
             <h1 data-cms="register_page.title">سجّل في البرنامج</h1>
-            <p data-cms="register_page.intro">املأ النموذج التالي وسيتواصل معك فريقنا لتأكيد التسجيل والخطوات التالية.</p>
+            <p>اختر النموذج المناسب لك من الأزرار أدناه.</p>
         </div>
     </section>
 
     <section class="register-page">
-        <div class="register-page-wrap">
-            <aside class="reg-summary" id="reg-summary" aria-live="polite">
-                <span class="store-type"><svg style="width:14px;height:14px;display:inline-block;vertical-align:-2px;margin-inline-end:4px"><use href="#icon-programs"></use></svg><span id="reg-type">حضوري</span></span>
-                <h3 id="reg-name">برنامج ABAT — حضوري</h3>
-                <p class="store-desc" id="reg-desc">برنامج فني تحليل السلوك التطبيقي كاملاً (نظري + إشراف عملي)، بحضور مباشر في دمشق.</p>
-                <div class="store-price"><b class="store-amount" id="reg-price">$150</b> <span id="reg-price-note">/ للمتدرب</span></div>
-            </aside>
-
-            <div class="reg-card">
-                <form class="register-form" id="reg-form" data-custom-submit action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="5b5fd8d2-0c97-4e56-983d-db5016750f2a" data-cms-attr="value:forms.access_key">
-                    <input type="hidden" name="subject" id="reg-subject" value="طلب تسجيل جديد — برنامج ABAT — حضوري">
-                    <input type="hidden" name="from_name" value="ABA Demy">
-                    <input type="hidden" name="program_id" id="reg-program-id" value="abat-in-person">
-                    <input type="hidden" name="اللغة" value="العربية">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off">
-
-                    <div class="field">
-                        <label for="reg-program" data-cms="register_page.program_label">البرنامج</label>
-                        <select id="reg-program" name="البرنامج" required>
-                                <option value="برنامج ABAT — حضوري" data-id="abat-in-person">برنامج ABAT — حضوري</option>
-                                <option value="برنامج ABAT — أونلاين" data-id="abat-online">برنامج ABAT — أونلاين</option>
-                                <option value="دورة مسجّلة" data-id="recorded-course">دورة مسجّلة</option>
-                        </select>
-                    </div>
-                    <div class="field">
-                        <label for="reg-name-in" data-cms="register_page.name_label">الاسم الكامل</label>
-                        <input type="text" id="reg-name-in" name="الاسم" required autocomplete="name">
-                    </div>
-                    <div class="field-row">
-                        <div class="field">
-                            <label for="reg-email" data-cms="register_page.email_label">البريد الإلكتروني</label>
-                            <input type="email" id="reg-email" name="email" required autocomplete="email" dir="ltr">
-                        </div>
-                        <div class="field">
-                            <label for="reg-phone" data-cms="register_page.phone_label">الهاتف / واتساب</label>
-                            <input type="tel" id="reg-phone" name="الهاتف" required autocomplete="tel" dir="ltr">
-                        </div>
-                    </div>
-                    <div class="field">
-                        <label for="reg-city" data-cms="register_page.city_label">المدينة</label>
-                        <input type="text" id="reg-city" name="المدينة" required>
-                    </div>
-                    <div class="field">
-                        <label for="reg-bg" data-cms="register_page.background_label">خلفيتك المهنية (اختياري)</label>
-                        <textarea id="reg-bg" name="الخلفية_المهنية" rows="3" data-cms-attr="placeholder:register_page.background_placeholder" placeholder="مثال: أخصائي تربية خاصة، معالج نطق، طالب، ولي أمر..."></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary btn-block" id="reg-submit" data-cms="register_page.submit">إرسال طلب التسجيل</button>
-                    <p class="form-note"><span data-cms="register.form_note">بإرسالك هذا النموذج تسمح لنا باستخدام بياناتك للتواصل معك بشأن طلبك فقط، ولا نبيعها. تمر النماذج عبر خدمة خارجية لمعالجتها (Web3Forms).</span> <a href="privacy.html" data-cms="privacy_page.link_label">سياسة الخصوصية</a></p>
-                    <p class="submit-result" id="reg-error" role="alert" hidden data-cms="register_page.error_message">تعذّر الإرسال. حاول مرة أخرى أو تواصل معنا عبر واتساب.</p>
-                </form>
-
-                <div class="reg-done" id="reg-done" hidden>
-                    <h2 data-cms="register_page.success_title">وصلنا طلبك</h2>
-                    <p data-cms="register_page.success_message">شكرًا لك. سيتواصل معك فريقنا قريبًا لتأكيد التسجيل.</p>
-                    <div class="coming-soon-actions">
-                        <a href="store.html" class="btn-primary" data-cms="register_page.back_to_store">العودة إلى المتجر</a>
-                        <a href="https://wa.me/963964887612" target="_blank" rel="noopener" class="btn-ghost" data-cms="register_page.whatsapp_label" data-cms-attr="href:contact.whatsapp_url">أو تواصل عبر واتساب مباشرة</a>
-                    </div>
+        <div class="register-page-wrap" style="grid-template-columns:1fr;max-width:640px">
+            <div class="reg-card" style="text-align:center">
+                <h2>اختر نموذج التسجيل</h2>
+                <p>التسجيل في الدورة المباشرة له نموذج خاص. وللبرامج القادمة يمكنك تسجيل اهتمامك لنعلمك عند فتح التسجيل.</p>
+                <div class="coming-soon-actions" style="margin-top:26px">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&entry.1273823068=Website" target="_blank" rel="noopener" class="btn-primary">سجّل في الدورة المباشرة (ABAT عبر Zoom)</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=QASP-S&entry.1443381699=Website" target="_blank" rel="noopener" class="btn-ghost">سجّل اهتمامك بالبرامج القادمة</a>
+                    <a href="https://wa.me/963964887612" target="_blank" rel="noopener" class="btn-ghost">أو تواصل عبر واتساب</a>
                 </div>
             </div>
         </div>
@@ -236,7 +185,6 @@
     <script src="assets/js/content-loader.js?v=20261104b"></script>
     <script src="assets/js/script.js?v=20261104b"></script>
     <script src="assets/js/store.js?v=20261104b"></script>
-    <script src="assets/js/register.js?v=20261104b"></script>
 </body>
 
 </html>
