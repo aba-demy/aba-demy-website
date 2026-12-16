@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>روابط ABA Demy</title>
+<link rel="icon" href="assets/images/icon-navy.png">
+<style>
+@font-face{font-family:'thmanyahsans';src:url('assets/fonts/thmanyahsans-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'thmanyahsans';src:url('assets/fonts/thmanyahsans-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font-family:'thmanyahsans',Tahoma,Arial,sans-serif;background:#091D4B;color:#F4EFDF;min-height:100vh;display:flex;justify-content:center;padding:28px 18px 36px}
+main{width:100%;max-width:480px;text-align:center}
+.logo{width:190px;max-width:60%;height:auto;margin:6px auto 10px;display:block}
+.tag{font-size:15px;opacity:.85;margin-bottom:26px;line-height:1.7}
+a.btn{display:block;background:#F4EFDF;color:#091D4B;text-decoration:none;border-radius:14px;padding:15px 18px;margin-bottom:12px;text-align:center;transition:transform .15s}
+a.btn:active,a.btn:hover{transform:scale(1.02)}
+a.btn b{display:block;font-size:17px;font-weight:700}
+a.btn span{display:block;font-size:13px;opacity:.75;margin-top:3px}
+a.btn.main{background:#F74343;color:#fff}
+a.btn.main span{opacity:.9}
+.foot{margin-top:22px;font-size:13px;opacity:.8}
+.foot a{color:#F4EFDF;margin:0 8px}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="assets/images/logo-ar-cream.png" alt="ABA Demy">
+<p class="tag">تدريب مهني في تحليل السلوك التطبيقي</p>
+<a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&amp;entry.2011727985=%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9+ABAT+%D8%B9%D8%A8%D8%B1+Zoom&amp;entry.1273823068=Website" target="_blank" rel="noopener" data-form><b>سجّل في دورة ABAT المباشرة</b><span>عبر Zoom</span></a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScKz3hPI8Ker4fVZqsWWNj_8jy_aQIlIHkYgxdOkAAsTj6nWw/viewform?usp=pp_url&amp;entry.2011727985=%D9%81%D8%AD%D8%B5+%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A+ABAT&amp;entry.1273823068=Website" target="_blank" rel="noopener" data-form><b>فحص الكفاءة العملي ABAT</b><span>سجّل للفحص</span></a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&amp;entry.1443381699=Website" target="_blank" rel="noopener" data-form><b>سجّل اهتمامك</b><span>للبرامج القادمة</span></a>
+<a class="btn" href="https://learn.aba-demy.com" target="_blank" rel="noopener"><b>منصة التعلم</b><span>دخول المتدربين</span></a>
+<a class="btn" href="https://aba-demy.com" target="_blank" rel="noopener"><b>الموقع الرسمي</b><span>البرامج والخدمات</span></a>
+<a class="btn" href="https://wa.me/963964887612" target="_blank" rel="noopener"><b>تواصل عبر واتساب</b><span>للاستفسارات</span></a>
+<p class="foot"><a href="en/links" data-keep>English</a> | <a href="/privacy.html">سياسة الخصوصية</a></p>
+</main>
+<script>
+(function(){
+  // Source tracking: ?src=instagram or ?src=facebook sets the "source" field in the Google Forms links.
+  var MAP={instagram:'Instagram',facebook:'Facebook'};
+  var s=(new URLSearchParams(location.search).get('src')||'').toLowerCase();
+  if(!MAP[s])return;
+  document.querySelectorAll('a[data-form]').forEach(function(a){
+    a.href=a.href.replace(/(entry\.(?:1273823068|1443381699)=)Website/,'$1'+MAP[s]);
+  });
+  document.querySelectorAll('a[data-keep]').forEach(function(a){
+    a.href+=(a.href.indexOf('?')>-1?'&':'?')+'src='+s;
+  });
+})();
+</script>
+</body>
+</html>
