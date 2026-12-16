@@ -327,6 +327,8 @@
     "items": [
       {
         "id": "abat-in-person",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=ABAT+%D8%A7%D9%84%D8%AD%D8%B6%D9%88%D8%B1%D9%8A&entry.1443381699=Website",
+        "register_label": "Register your interest",
         "name": "ABAT Program — In-Person",
         "type": "In-Person",
         "price": 150,
@@ -350,6 +352,8 @@
       },
       {
         "id": "recorded-course",
+        "register_url": "https://docs.google.com/forms/d/e/1FAIpQLScSetm5-QdHjrQbiLl8b6eDB49BQneUsteQauVtP3_ItR5t7w/viewform?usp=pp_url&entry.253278823=ABAT+%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D9%84+%D8%B0%D8%A7%D8%AA%D9%8A%D8%A7&entry.1443381699=Website",
+        "register_label": "Register your interest",
         "name": "Recorded Course",
         "type": "Recorded",
         "price": 80,
@@ -422,7 +426,7 @@
     "eyebrow": "Privacy",
     "title": "Privacy Policy",
     "intro": "We respect your privacy. This page explains in plain words what data we collect, why, and who it passes through.",
-    "updated": "Last updated: October 2026",
+    "updated": "Last updated: December 2026",
     "sections": [
       {
         "title": "Who we are",
@@ -430,15 +434,15 @@
       },
       {
         "title": "Data we collect",
-        "text": "When you fill in the registration or contact form we collect: your name, email, phone or WhatsApp number, city, professional background (optional), the program you chose, and your message. We do not ask for payment details and we do not collect sensitive data."
+        "text": "When you fill in the registration form we collect: your name in English as it will be printed on the certificate, email, WhatsApp number, country and city, your qualification, the program you chose, and a discount or referral code if you have one. When you fill in the interest or contact form we collect: your name, a way to reach you, and your interest or your message. We do not ask for bank card details through the site. We may keep the proof of transfer you send us to confirm payment. We do not collect sensitive data."
       },
       {
         "title": "How we use it",
-        "text": "We use it to answer your request and to contact you about programs, cohort dates and registration. We do not sell your data, and we do not send you marketing messages without your consent."
+        "text": "We use it to answer your request and to contact you about programs, cohort dates and registration, and to issue certificates and keep training records. We do not sell your data, and we do not send you marketing messages without your consent."
       },
       {
         "title": "Who your data passes through",
-        "text": "Forms are sent through Web3Forms (a third-party service) to our email inbox. The website is hosted on Cloudflare and its files are stored on GitHub. If you contact us on WhatsApp, the conversation is governed by WhatsApp's policy. We share your data with these providers only as far as needed to run the site and receive your request."
+        "text": "Registration and interest data is stored in Google services (Forms, Sheets and Drive) under the academy's account, and only the people who run the academy can see it. Contact forms are sent through Web3Forms (a third-party service) to our email inbox. The website is hosted on Cloudflare and its files are stored on GitHub. If you contact us on WhatsApp, the conversation is governed by WhatsApp's policy. We share your data with these providers only as far as needed to run the site, manage registration and receive your request."
       },
       {
         "title": "Cart and browser storage",
@@ -446,7 +450,7 @@
       },
       {
         "title": "How long we keep it",
-        "text": "We keep your messages for as long as needed to reply to you and manage registration, then we delete them."
+        "text": "We keep interest data and messages for as long as needed to reply to you and stay in touch, then we delete them when they are no longer needed or when you ask. Registration data is kept for the length of the program and afterwards for as long as needed for training records and for issuing and verifying certificates."
       },
       {
         "title": "Your rights",

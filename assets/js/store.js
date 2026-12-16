@@ -221,7 +221,12 @@
             // a product with an external registration link (register_url) opens that form instead
             document.querySelectorAll('a[data-register-id]').forEach(function (a) {
                 var external = a.getAttribute('data-register-url');
-                if (external) { a.setAttribute('href', external); return; }
+                if (external) {
+                    a.setAttribute('href', external);
+                    var label = a.getAttribute('data-register-label');
+                    if (label) { a.textContent = label; }
+                    return;
+                }
                 a.setAttribute('href', 'register.html?program=' + encodeURIComponent(a.getAttribute('data-register-id')));
             });
         });
